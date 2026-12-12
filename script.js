@@ -32,13 +32,13 @@ const homeChips = document.querySelectorAll("[data-home-filter]");
 const homeCourses = document.querySelectorAll("[data-home-courses] [data-audience]");
 
 const homeLabels = {
-  all: { kicker: "For you", aria: "Qamishlo home screen with mixed courses" },
-  kids: { kicker: "For kids", aria: "Qamishlo home screen with kids courses" },
-  adults: { kicker: "For adults", aria: "Qamishlo home screen with adult courses" },
+  all: { kicker: "For you", aria: "Qamishlo home screen with courses and bedtime stories" },
+  courses: { kicker: "Courses", aria: "Qamishlo home screen with adult courses" },
+  bedtime: { kicker: "Bedtime", aria: "Qamishlo bedtime stories home screen" },
 };
 
 const setHomeFilter = (filter) => {
-  const label = homeLabels[filter] ?? homeLabels.kids;
+  const label = homeLabels[filter] ?? homeLabels.courses;
   if (homeKicker) homeKicker.textContent = label.kicker;
   homePhone?.setAttribute("aria-label", label.aria);
 
@@ -49,17 +49,17 @@ const setHomeFilter = (filter) => {
   });
 
   if (filter === "all") {
-    let kids = 0;
-    let adults = 0;
+    let courses = 0;
+    let bedtime = 0;
     homeCourses.forEach((card) => {
       const audience = card.dataset.audience;
       let visible = false;
-      if (audience === "kids" && kids < 3) {
+      if (audience === "courses" && courses < 3) {
         visible = true;
-        kids += 1;
-      } else if (audience === "adults" && adults < 2) {
+        courses += 1;
+      } else if (audience === "bedtime" && bedtime < 2) {
         visible = true;
-        adults += 1;
+        bedtime += 1;
       }
       card.hidden = !visible;
     });
@@ -96,19 +96,19 @@ interruptBtn?.addEventListener("click", async () => {
 
   await sleep(700);
   demo.classList.remove("is-listening");
-  addBubble("user", "Why is space black if the Sun is so bright?");
+  addBubble("user", "How did roads keep distant provinces loyal?");
   interruptLabel.textContent = "Answering…";
 
   await sleep(900);
   addBubble(
     "ai",
-    "Great question. Space looks black because there’s almost nothing out there for sunlight to bounce off - no air, no dust cloud around Earth. The Sun lights up planets and moons when its rays hit them. Empty space doesn’t glow back."
+    "Great question. Roads weren’t just for armies - they carried tax collectors, traders, and news on a predictable schedule. A province that could reach Rome, and be reached by Rome, felt inside the system instead of forgotten at the edge."
   );
 
   await sleep(1600);
   interruptLabel.textContent = "Resuming";
   lesson.textContent =
-    "Resuming with a fade-in… “So the Goldilocks zone isn’t about looking special from far away - it’s about the right distance for liquid water, and a sky that can hold the light.”";
+    "Resuming with a fade-in… “So the map held together less by one battle than by routes people could trust - stone, law, and the stories that traveled with them.”";
 
   await sleep(1400);
   demo.classList.remove("is-paused", "is-listening");

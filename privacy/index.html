@@ -6,7 +6,7 @@
     <title>Privacy Policy - Qamishlo</title>
     <meta
       name="description"
-      content="How Qamishlo handles data in the private beta: Google sign-in, voice Q&A, course generation, and crash telemetry."
+      content="How Qamishlo handles data: sign-in, audio courses, bedtime stories, in-app purchases, account deletion, and crash telemetry."
     />
     <meta name="theme-color" content="#e8eee9" />
     <link rel="icon" href="../favicon.png?v=2" type="image/png" />
@@ -39,78 +39,81 @@
     </header>
 
     <main class="legal">
-      <p class="eyebrow">Legal · Private beta</p>
+      <p class="eyebrow">Legal</p>
       <h1>Privacy Policy</h1>
-      <p class="legal-meta">Last updated: September 4, 2026 · Version 2</p>
+      <p class="legal-meta">Last updated: December 2026 · Version 3</p>
       <p class="legal-note">
-        This policy describes how the Qamishlo private beta actually works today. It is not formal
-        legal advice and may change as the product evolves. Contact
+        This policy describes how Qamishlo handles information when you use the iOS and Android
+        apps and this website. It is not formal legal advice and may change as the product evolves.
+        Contact
         <a href="mailto:gidi@qamishlo.org">gidi@qamishlo.org</a> with questions or deletion
         requests.
       </p>
 
       <h2>Who we are</h2>
       <p>
-        Qamishlo is an invite-only audio learning app operated by Gidrono
+        Qamishlo is an audio learning app operated by Gidrono
         (<a href="mailto:gidi@qamishlo.org">gidi@qamishlo.org</a>). The public site is
-        <a href="https://qamishlo.org">qamishlo.org</a>. The beta API runs on the operator’s
-        configured host.
+        <a href="https://qamishlo.org">qamishlo.org</a>. The app is available on the Apple App
+        Store and Google Play.
       </p>
 
       <h2>Who this applies to</h2>
       <p>
-        Private-beta testers who use the Android app (including installs from Google Play testing
-        tracks) or the web preview. There is no public self-serve signup. Access is limited to
-        people the operator has allowlisted.
+        People who create a Qamishlo account and use the apps (adult audio courses and Bedtime
+        Stories), and visitors to qamishlo.org. Accounts are created and managed by adults.
       </p>
 
       <h2>How you sign in</h2>
       <p>
-        On Android Play / private-beta builds, you sign in with <strong>Google</strong> through
-        <strong>Microsoft Entra External ID</strong>. We receive identity claims from that sign-in
-        (typically email and a stable account id) and create or update your Qamishlo account from
-        them. We do not use a separate email/password account in this beta.
-      </p>
-      <p>
-        Access is gated by an operator-managed allowlist, usually your Google account email (the
-        same address used for Play testing where applicable). Some flows may still use a revocable
-        invite token that the operator issues and links to your signed-in account. Sharing invite
-        tokens is not allowed.
+        You sign in with <strong>Apple</strong>, <strong>Google</strong>, or
+        <strong>Microsoft</strong> through <strong>Microsoft Entra External ID</strong>. We receive
+        identity claims from that sign-in (typically email and a stable account id) and create or
+        update your Qamishlo account from them. We do not use a separate email/password account.
       </p>
 
       <h2>What we collect and process</h2>
       <ul>
         <li>
-          <strong>Account identity.</strong> Email and provider account identifiers from Google /
-          Entra sign-in; a Qamishlo <code>user_id</code>; optional display name you choose; and
-          whether your account is linked to an allowlisted invite.
+          <strong>Account identity.</strong> Email and provider account identifiers from Apple /
+          Google / Microsoft / Entra sign-in; a Qamishlo <code>user_id</code>; optional display name
+          you choose; and account preferences (for example app mode: Courses or Bedtime Stories).
         </li>
         <li>
           <strong>Course inputs.</strong> Subject, learning goal, language, and level you submit to
           generate courses.
         </li>
         <li>
-          <strong>Generated learning content.</strong> Lesson scripts, synthesized lesson audio,
+          <strong>Bedtime story inputs.</strong> Story topics you enter when generating a bedtime
+          story. Please do not enter children’s real names, addresses, or school names. Topics may
+          be processed by our AI providers to create story text and narration.
+        </li>
+        <li>
+          <strong>Generated learning content.</strong> Lesson and story scripts, synthesized audio,
           playback progress, course ratings, and related catalog data stored on our servers (and may
           be stored in Azure Blob storage).
         </li>
         <li>
-          <strong>Voice Q&amp;A.</strong> When you ask a spoken question, a short microphone clip
-          (about 30 seconds or less) is uploaded so we can transcribe it with Microsoft Azure OpenAI
-          speech-to-text. We do not keep the raw audio file after transcription. Question and answer
-          text may be stored; answer audio may be stored for playback. Typed questions are processed
-          the same way without uploading mic audio.
+          <strong>Voice Q&amp;A.</strong> When you ask a spoken question in Courses mode, a short
+          microphone clip (about 30 seconds or less) is uploaded so we can transcribe it with
+          Microsoft Azure OpenAI speech-to-text. We do not keep the raw audio file after
+          transcription. Question and answer text may be stored; answer audio may be stored for
+          playback. Typed questions are processed the same way without uploading mic audio.
         </li>
         <li>
-          <strong>Crash and error diagnostics</strong> (Android azureDev / Play beta builds).
-          Technical crash/error reports (app version, OS version, device model, exception
-          message/stack, <code>user_id</code>, optional session/course/lesson ids) may be sent to our
-          API and optionally to Azure Application Insights. We scrub secrets and signed URL query
-          parameters before sending.
+          <strong>Purchase and credit records.</strong> Store product identifiers, receipt /
+          transaction verification results from Apple or Google, and your generate-credit balance.
+          We never receive or store payment card numbers.
+        </li>
+        <li>
+          <strong>Crash and error diagnostics.</strong> Technical crash/error reports (app version,
+          OS version, device model, exception message/stack, <code>user_id</code>, optional
+          session/course/lesson ids) may be sent to our API and optionally to Azure Application
+          Insights. We scrub secrets and signed URL query parameters before sending.
         </li>
         <li>
           <strong>Operational records.</strong> Estimated AI spend, activity events, and generation
-          job metadata tied to your account / invite.
+          job metadata tied to your account.
         </li>
       </ul>
 
@@ -118,40 +121,77 @@
       <ul>
         <li>
           <strong>Onboarding questionnaire answers</strong> used in the app UI (other than display
-          name, which may be saved to your account) are not sent to our servers in this beta.
+          name, which may be saved to your account) are not sent to our servers by default.
         </li>
         <li>
-          <strong>Commute detection.</strong> Activity recognition (walking / in-vehicle) and car
-          Bluetooth connection signals are used only on the device to show an optional local
+          <strong>Commute detection (Android).</strong> Activity recognition (walking / in-vehicle)
+          and car Bluetooth connection signals are used only on the device to show an optional local
           “ready to listen?” reminder. We do not upload commute, motion, or Bluetooth payloads to
           Qamishlo servers. Google Play services may process activity recognition on Google’s side;
           Qamishlo does not receive that stream.
         </li>
         <li>
           <strong>Local session data.</strong> Auth tokens and related session preferences are stored
-          on the device (or in browser storage for the web preview). Offline lesson downloads and
-          local caches may also remain on the device until you clear app data or uninstall.
+          on the device. Offline lesson or story downloads, bedtime white-noise assets, and local
+          caches may also remain on the device until you clear app data or uninstall.
         </li>
       </ul>
 
-      <h2>Permissions (Android)</h2>
+      <h2>Permissions</h2>
       <ul>
-        <li><strong>Microphone</strong> - speak questions mid-lesson; short clips are transcribed as described above.</li>
-        <li><strong>Activity recognition</strong> - optional commute reminders (on-device only).</li>
-        <li><strong>Bluetooth connect</strong> - optional reminders when car Bluetooth connects (on-device only).</li>
-        <li><strong>Notifications</strong> - course-ready and commute nudge alerts.</li>
+        <li><strong>Microphone</strong> - speak questions mid-lesson in Courses mode; short clips are transcribed as described above.</li>
+        <li><strong>Activity recognition (Android)</strong> - optional commute reminders (on-device only).</li>
+        <li><strong>Bluetooth connect (Android)</strong> - optional reminders when car Bluetooth connects (on-device only).</li>
+        <li><strong>Notifications</strong> - course-ready and optional nudge alerts.</li>
       </ul>
       <p>You can deny these permissions; the app still works with reduced features (for example, typed questions instead of voice).</p>
+
+      <h2>In-App Purchases</h2>
+      <p>
+        Qamishlo offers optional <strong>consumable course-generation packs</strong> (credits) that
+        you can buy through the Apple App Store or Google Play. Credits can be used to generate
+        custom audio courses or bedtime stories. Listening to catalog content remains free.
+      </p>
+      <ul>
+        <li>
+          <strong>Payments are handled by Apple or Google</strong>, not by Qamishlo. We never see or
+          store your payment card details.
+        </li>
+        <li>
+          After a purchase, Qamishlo <strong>verifies the store receipt / transaction</strong> with
+          Apple or Google and updates your credit balance on our servers.
+        </li>
+        <li>
+          We keep purchase verification and credit-ledger records so we can prevent duplicate
+          redemption, support refunds where applicable, and show your remaining balance.
+        </li>
+      </ul>
+
+      <h2>Account deletion</h2>
+      <p>
+        You can permanently delete your account and associated data directly in the app:
+        <strong>Settings → Account → Delete account</strong>. You can also email
+        <a href="mailto:gidi@qamishlo.org">gidi@qamishlo.org</a> to request deletion. Deletion
+        removes account identity and associated personal content we hold for that account (including
+        generated courses/stories tied to you). We may retain limited purchase verification records
+        as needed to prevent reuse of the same store receipt after re-signup, and anonymized or
+        aggregated operational records where required for security, fraud prevention, or legal
+        compliance.
+      </p>
 
       <h2>Processors and third parties</h2>
       <p>Depending on the feature, we use:</p>
       <ul>
         <li>
-          <strong>Google</strong> - Sign in with Google (identity); Google Play distribution and Play
-          services for optional on-device activity recognition.
+          <strong>Apple</strong> - Sign in with Apple; App Store distribution and In-App Purchase
+          receipt verification.
         </li>
         <li>
-          <strong>Microsoft Entra External ID</strong> - authentication for the Android beta.
+          <strong>Google</strong> - Sign in with Google; Google Play distribution, Play Billing
+          verification, and Play services for optional on-device activity recognition.
+        </li>
+        <li>
+          <strong>Microsoft Entra External ID</strong> - authentication for the apps.
         </li>
         <li>
           <strong>Microsoft Azure</strong> - OpenAI chat, speech-to-text, text-to-speech,
@@ -160,31 +200,35 @@
         <li><strong>ElevenLabs</strong> - lesson narration audio synthesis (when configured).</li>
       </ul>
       <p>
-        We do not sell your personal information. We do not run marketing or product-analytics SDKs
-        (no advertising ID collection) in this beta.
+        We do not sell your personal information. We do not run marketing or advertising SDKs (no
+        advertising ID collection for ads).
       </p>
 
-      <h2>Retention and deletion</h2>
+      <h2>Retention</h2>
       <p>
-        Beta data is retained while the private beta operates and as needed for debugging, cost
-        control, and the shared course catalog. To request deletion of data associated with your
-        account (email / <code>user_id</code>), email
-        <a href="mailto:gidi@qamishlo.org">gidi@qamishlo.org</a>. We may revoke your access at any
-        time.
+        We retain account and content data while your account is active and as needed to operate the
+        service, shared catalog, billing integrity, debugging, and cost control. When you delete
+        your account (in-app or by email request), we delete or de-identify associated personal data
+        as described under Account deletion.
       </p>
 
       <h2>Children</h2>
       <p>
-        The private beta is not directed at children under 13 (or the equivalent minimum age in your
-        region), and the intended audience is adults (18+). Do not use it if you are under the
-        applicable minimum age.
+        Qamishlo is operated by adults and parents. Accounts are created and managed by adults.
+        Parents may use <strong>Bedtime Stories</strong> to play stories for their children.
+        Qamishlo does not knowingly collect personal data directly from children under 13 (or the
+        equivalent minimum age in your region), and we do not offer child-owned accounts.
+      </p>
+      <p>
+        If you believe we have collected personal information from a child under 13, contact
+        <a href="mailto:gidi@qamishlo.org">gidi@qamishlo.org</a> and we will delete it.
       </p>
 
       <h2>Changes</h2>
       <p>
-        We may update this policy as the beta changes. Material updates will bump the version shown
-        in the app’s accept screen. Continued use after you accept a new version means you agree to
-        the updated policy.
+        We may update this policy as the product changes. Material updates will bump the version
+        shown in the app’s accept screen. Continued use after you accept a new version means you
+        agree to the updated policy.
       </p>
 
       <h2>Contact</h2>
