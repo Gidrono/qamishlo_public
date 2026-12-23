@@ -3,403 +3,303 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Qamishlo - Learn something new every day.</title>
+    <title>Jewish Bedtime Stories by Qamishlo</title>
     <meta
       name="description"
-      content="Adult AI audio courses you can interrupt to ask why - plus Bedtime Stories parents play for their kids. Free to listen on iPhone and Android."
+      content="From King David to Albert Einstein: bedtime stories that make kids proud of where they come from. Narrated picture books in English and Hebrew for ages 3 to 9."
     />
-    <meta name="theme-color" content="#e8eee9" />
-    <meta property="og:title" content="Qamishlo - Learn something new every day." />
-    <meta
-      property="og:description"
-      content="Adult AI audio courses with mid-lesson questions, and Bedtime Stories for parents to play at night. Available on the App Store and Google Play."
-    />
+    <meta name="theme-color" content="#f6b9a2" />
+    <link rel="canonical" href="https://qamishlo.org/" />
+    <meta property="og:site_name" content="Qamishlo" />
+    <meta property="og:title" content="Jewish Bedtime Stories by Qamishlo" />
+    <meta property="og:description" content="From King David to Albert Einstein: stories that make kids proud of where they come from. In English and Hebrew, on iPhone and Android." />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://qamishlo.org/" />
+    <meta property="og:image" content="https://qamishlo.org/images/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="favicon.png?v=2" type="image/png" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Frank+Ruhl+Libre:wght@500;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=4" />
   </head>
   <body>
-    <div class="world" aria-hidden="true">
-      <img class="world-svg" src="vista.svg" alt="" />
-      <div class="mist"></div>
-      <div class="vignette"></div>
-    </div>
-
-    <header class="nav">
-      <a class="logo" href="#top" aria-label="Qamishlo home">
-        <img class="logo-mark" src="mark.png?v=2" width="36" height="36" alt="" />
-        <span class="logo-word">Qamishlo</span>
-      </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#ask">Ask why</a>
-        <a href="#bedtime">Bedtime</a>
-        <a class="btn btn-sm" href="#download">Get the app</a>
-      </nav>
-      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
-        <span></span><span></span>
-      </button>
-    </header>
-
-    <main id="top">
-      <section class="hero">
-        <div class="hero-copy">
-          <p class="brand-lockup reveal">
-            <img class="brand-mark" src="mark.png?v=2" width="56" height="56" alt="" />
-            <span class="brand-name">Qamishlo</span>
-          </p>
-          <h1 class="reveal">Learn something new every day.</h1>
-          <p class="hero-sub reveal">Adult audio courses. Bedtime stories for kids.</p>
-          <p class="lede reveal">
-            High quality AI audio courses for your commute - interrupt anytime to ask why. When the
-            day winds down, switch to Bedtime Stories and play a calm story for your children.
-            Accounts are managed by adults.
-          </p>
-          <div class="hero-actions reveal">
-            <a class="btn" href="#download">Get the app</a>
-            <a class="btn btn-ghost" href="#ask">Hear them ask why</a>
-          </div>
-        </div>
-
-        <div class="hero-phone reveal">
-          <div class="phone" data-home-phone aria-label="Qamishlo home screen with adult courses">
-            <div class="phone-inner">
-              <div class="app-vista"><img src="vista.svg" alt="" /></div>
-              <div class="island"></div>
-              <div class="status-bar"><span>9:41</span><span>LTE</span></div>
-              <div class="app-screen home-screen">
-                <p class="app-kicker" data-home-kicker>Courses</p>
-                <h2 class="app-title">Learn every day</h2>
-                <div class="chips" role="tablist" aria-label="App mode">
-                  <button type="button" class="chip" role="tab" data-home-filter="all" aria-selected="false">
-                    All
-                  </button>
-                  <button
-                    type="button"
-                    class="chip selected"
-                    role="tab"
-                    data-home-filter="courses"
-                    aria-selected="true"
-                  >
-                    Courses
-                  </button>
-                  <button
-                    type="button"
-                    class="chip"
-                    role="tab"
-                    data-home-filter="bedtime"
-                    aria-selected="false"
-                  >
-                    Bedtime
-                  </button>
-                </div>
-                <div class="home-courses" data-home-courses>
-                  <article class="course-card accent-rose" data-audience="courses">
-                    <p class="course-kicker">In progress</p>
-                    <h3>Buddhism</h3>
-                    <p class="course-meta">Lesson 1 · 8 min left</p>
-                    <div class="progress"><span style="width: 38%"></span></div>
-                  </article>
-                  <article class="course-card accent-sky" data-audience="courses">
-                    <h3>System Design</h3>
-                    <p class="course-meta">8 chapters · ready to listen</p>
-                  </article>
-                  <article class="course-card accent-amber" data-audience="courses">
-                    <h3>Getting promoted</h3>
-                    <p class="course-meta">7 chapters · catalog</p>
-                  </article>
-                  <article class="course-card accent-violet" data-audience="courses">
-                    <h3>History of Rome</h3>
-                    <p class="course-meta">12 chapters · ready to listen</p>
-                  </article>
-                  <article class="course-card accent-mint" data-audience="courses">
-                    <h3>Rare earth minerals</h3>
-                    <p class="course-meta">10 chapters · catalog</p>
-                  </article>
-                  <article class="course-card accent-rose" data-audience="bedtime" hidden>
-                    <p class="course-kicker">Tonight</p>
-                    <h3>The quiet aquarium</h3>
-                    <p class="course-meta">~8 min · bedtime story</p>
-                  </article>
-                  <article class="course-card accent-sky" data-audience="bedtime" hidden>
-                    <h3>Moon garden mice</h3>
-                    <p class="course-meta">Catalog · ready to play</p>
-                  </article>
-                  <article class="course-card accent-amber" data-audience="bedtime" hidden>
-                    <h3>A train through the clouds</h3>
-                    <p class="course-meta">Catalog · gentle ride</p>
-                  </article>
-                  <article class="course-card accent-violet" data-audience="bedtime" hidden>
-                    <h3>The lighthouse keepers</h3>
-                    <p class="course-meta">Catalog · soft ending</p>
-                  </article>
-                  <article class="course-card accent-mint" data-audience="bedtime" hidden>
-                    <h3>White noise</h3>
-                    <p class="course-meta">Fade after the story</p>
-                  </article>
-                </div>
-              </div>
-              <div class="home-indicator"></div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="interrupt" id="ask">
-        <div class="interrupt-head">
-          <p class="kicker">01 - Ask why</p>
-          <h2>Your questions deserve better answers.</h2>
-          <p>
-            Mid-lesson, pause and ask about what you just heard. Qamishlo answers with the recent
-            lesson in context - then fades back in. No screens. No searching for the right podcast
-            clip on the drive home.
-          </p>
-        </div>
-
-        <div class="demo" data-demo>
-          <div class="demo-phone">
-            <div class="demo-bar">
-              <span class="demo-live"></span>
-              History of Rome
-            </div>
-            <p class="demo-lesson" data-lesson>
-              “…Rome wasn’t built on a single victory. It held together because roads, laws, and
-              shared stories moved with the army - so a distant province still felt like part of the
-              same map.”
-            </p>
-            <div class="wave" aria-hidden="true">
-              <span></span><span></span><span></span><span></span><span></span>
-              <span></span><span></span><span></span><span></span><span></span>
-              <span></span><span></span><span></span><span></span><span></span>
-            </div>
-            <div class="demo-chat" data-chat hidden></div>
-            <button class="interrupt-btn" type="button" data-interrupt>
-              <span data-interrupt-label>Hold to ask</span>
-            </button>
-            <p class="demo-hint">Try asking why - no signup required</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="library" id="library">
-        <div class="library-head">
-          <p class="kicker">02 - What you listen to</p>
-          <h2>History, science, and skills - explained so they stick.</h2>
-          <p>
-            Browse adult courses already in the catalog. Want something that isn’t there? Generate a
-            custom multi-chapter course for headphones.
-          </p>
-        </div>
-        <div class="cats">
-          <article class="cat accent-violet">
-            <h3>Adults</h3>
-            <p>Buddhism</p>
-            <p>System Design</p>
-            <p>Getting promoted</p>
-            <p>History of Rome</p>
-            <p>Rare earth minerals</p>
-          </article>
-          <article class="cat accent-sky">
-            <h3>Also in the catalog</h3>
-            <p>Money &amp; markets</p>
-            <p>Climate &amp; weather</p>
-            <p>How maps work</p>
-            <p>Ancient Egypt</p>
-            <p>Stories that built the world</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="for-you" id="for-you" aria-labelledby="for-you-title">
-        <div class="for-you-copy">
-          <p class="kicker">03 - Built for real listening</p>
-          <h2 id="for-you-title">Courses for your commute. Stories for their bedtime.</h2>
-          <p>
-            One app, two modes. Spend the day on adult courses with interrupt-to-ask. When evening
-            comes, switch to Bedtime Stories - calm narration parents play for kids, with a sleep
-            timer and soft white noise.
-          </p>
-        </div>
-      </section>
-
-      <section class="stage" id="bedtime" aria-labelledby="stage-title">
-        <div class="stage-copy">
-          <p class="kicker">04 - Bedtime Stories</p>
-          <h2 id="stage-title">Parents play. Kids listen.</h2>
-          <p>
-            Bedtime Stories is for adults who want a gentle wind-down for their children. You run
-            the account. Browse a free curated catalog with audio narration, then play stories in a
-            dark player with a sleep timer, soft white noise, offline listening, and picture-book
-            downloads (PDF, EPUB, or CBZ).
-          </p>
-          <ul class="checklist">
-            <li>Adult-managed accounts - no child sign-in</li>
-            <li>Free curated catalog with audio narration</li>
-            <li>Offline listening and picture-book downloads</li>
-            <li>Sleep timer and soft white noise after</li>
-          </ul>
-        </div>
-
-        <div class="phone-wrap reveal">
-          <div class="phone" role="img" aria-label="Qamishlo bedtime stories home screen">
-            <div class="phone-inner">
-              <div class="app-vista"><img src="vista.svg" alt="" /></div>
-              <div class="island"></div>
-              <div class="status-bar"><span>9:41</span><span>LTE</span></div>
-              <div class="app-screen family-screen">
-                <p class="app-kicker">Bedtime</p>
-                <h2 class="app-title">Tonight</h2>
-                <p class="family-invite">Parents play · kids listen</p>
-                <article class="course-card accent-rose compact">
-                  <p class="course-kicker">Catalog</p>
-                  <h3>The quiet aquarium</h3>
-                  <p class="course-meta">~8 min · soft ending</p>
-                </article>
-                <article class="course-card accent-sky compact">
-                  <p class="course-kicker">White noise</p>
-                  <h3>After the story</h3>
-                  <p class="course-meta">Fade · sleep timer</p>
-                </article>
-              </div>
-              <div class="home-indicator"></div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="steps" id="how">
-        <p class="kicker">05 - How a course is born</p>
-        <h2>From curiosity to lesson one, then the rest in the background.</h2>
-        <ol class="step-list">
-          <li class="reveal">
-            <span class="step-num">01</span>
-            <div>
-              <h3>Browse the catalog - or name any topic</h3>
-              <p>
-                Start from what’s already loved, or describe a subject and Qamishlo will generate an
-                8-10 chapter high quality AI course. If we already have that topic, we open it
-                instantly.
-              </p>
-            </div>
-          </li>
-          <li class="reveal">
-            <span class="step-num">02</span>
-            <div>
-              <h3>Listen on headphones</h3>
-              <p>
-                Multi-chapter audio with a calm teaching voice. Lesson one starts when ready; the
-                rest prepares while you listen. Interrupt anytime to ask why.
-              </p>
-            </div>
-          </li>
-          <li class="reveal">
-            <span class="step-num">03</span>
-            <div>
-              <h3>Catalog is free; generate uses a pack</h3>
-              <p>
-                Listening stays free - including the Bedtime Stories catalog. Optional consumable
-                credit packs from the App Store or Google Play unlock custom AI course generation.
-              </p>
-            </div>
-          </li>
-          <li class="reveal">
-            <span class="step-num">04</span>
-            <div>
-              <h3>Switch to Bedtime when the day ends</h3>
-              <p>
-                Open Bedtime Stories for a calm player, curated tales, and white noise after the
-                story - still on the same adult account.
-              </p>
-            </div>
-          </li>
-        </ol>
-      </section>
-
-      <div class="marquee" aria-hidden="true">
-        <div class="marquee-track">
-          <span>Buddhism</span><span>History of Rome</span>
-          <span>System Design</span><span>Getting promoted</span>
-          <span>The quiet aquarium</span><span>Rare earth minerals</span>
-          <span>Moon garden mice</span><span>Money &amp; markets</span>
-          <span>Buddhism</span><span>History of Rome</span>
-          <span>System Design</span><span>Getting promoted</span>
-          <span>The quiet aquarium</span><span>Rare earth minerals</span>
-          <span>Moon garden mice</span><span>Money &amp; markets</span>
-        </div>
-      </div>
-
-      <section class="download" id="download">
-        <p class="kicker">Get the app</p>
-        <h2>Learning for you. Stories for bedtime.</h2>
-        <p>
-          High quality AI audio courses and Bedtime Stories on iPhone and Android - free to listen.
-          Available now on the App Store and Google Play.
-        </p>
-        <div class="store-buttons">
-          <a
-            class="store-btn store-btn-play"
-            href="https://apps.apple.com/us/app/qamishlo/id6813604998"
-            target="_blank"
-            rel="noopener"
-          >
-            <svg class="store-btn-logo" viewBox="0 0 24 24" aria-hidden="true">
-              <path
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="apple" viewBox="0 0 24 24"><path
                 fill="currentColor"
                 d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"
-              />
-            </svg>
-            <span class="store-btn-text">
-              <span class="store-btn-kicker">Download on the</span>
-              <span class="store-btn-name">App Store</span>
-            </span>
-          </a>
-          <a
-            class="store-btn store-btn-play"
-            href="https://play.google.com/store/apps/details?id=com.qamishlo.app.beta"
-            target="_blank"
-            rel="noopener"
-          >
-            <svg class="store-btn-logo" viewBox="0 0 24 24" aria-hidden="true">
-              <path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z" />
+              /></symbol>
+      <symbol id="play" viewBox="0 0 24 24"><path fill="#00d7fe" d="M3.6 1.8c-.3.3-.5.8-.5 1.4v17.6c0 .6.2 1.1.5 1.4l.1.1 9.9-9.9v-.2L3.7 1.7z" />
               <path fill="#ffce00" d="M16.9 15.6l-3.3-3.3v-.2l3.3-3.3.1.1 3.9 2.2c1.1.6 1.1 1.7 0 2.3l-3.9 2.2z" />
               <path fill="#ff3a44" d="M17 15.5l-3.4-3.4L3.6 22.2c.4.4 1 .4 1.7.1L17 15.5" />
-              <path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z" />
-            </svg>
-            <span class="store-btn-text">
-              <span class="store-btn-kicker">Get it on</span>
-              <span class="store-btn-name">Google Play</span>
-            </span>
-          </a>
+              <path fill="#00f076" d="M17 8.8L5.3 2.1c-.7-.4-1.3-.3-1.7.1l10 10L17 8.8z" /></symbol>
+    </svg>
+
+    <header class="hero">
+      <svg class="hills" viewBox="0 0 1440 380" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#d9a0a6" d="M0 150C170 70 300 60 470 130S790 190 960 110s330-70 480 10v260H0z" />
+        <path fill="#b97a93" d="M0 230c190-70 360-60 560 0s420 40 580-20 220-40 300-20v190H0z" />
+        <path fill="#e58f63" d="M0 280c220-60 420-40 660 10s500 20 780-50v140H0z" />
+        <path fill="#fff" d="M0 352c260-50 480-30 760-6s460 10 680-26v60H0z" />
+      </svg>
+      <nav class="nav" aria-label="Primary" style="position: relative">
+        <a class="logo" href="/">Qamishlo <small>Jewish Bedtime Stories</small></a>
+        <a href="#stories">Stories</a>
+        <a href="#app">The app</a>
+        <a href="#price">Price</a>
+        <a class="btn" href="#download">Get the app</a>
+      </nav>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <h1><span>From King David</span> <span>to Albert Einstein</span></h1>
+          <p class="motto">Bedtime stories that make kids proud of where they come from.</p>
+          <p class="hero-note">Narrated picture books in English and Hebrew, for ages 3 to 9.</p>
+          <div class="stores">
+            <a class="store" href="https://apps.apple.com/us/app/qamishlo/id6813604998" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#apple" /></svg>
+              <span><small>Download on the</small><b>App Store</b></span>
+            </a>
+            <a class="store" href="https://play.google.com/store/apps/details?id=com.qamishlo.app.beta" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#play" /></svg>
+              <span><small>Get it on</small><b>Google Play</b></span>
+            </a>
+          </div>
         </div>
-        <p class="native-note">Native on iOS &amp; Android - real audio learning, not a wrapper.</p>
+        <div class="book">
+          <div class="spread">
+            <figure class="page">
+              <img src="images/stories/burning-bush-page.webp" width="820" height="1090" alt="Moses the shepherd and a lamb beside the burning bush at sunset" />
+              <figcaption>Moses at the burning bush</figcaption>
+            </figure>
+            <figure class="page">
+              <img src="images/stories/einstein-page.webp" width="820" height="1090" alt="Albert Einstein on his porch with three children and a small blue owl" />
+              <figcaption>An evening on Einstein’s porch</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="band" id="stories" aria-labelledby="stories-title">
+        <div class="wrap">
+          <div class="stories-top">
+            <div>
+              <h2 id="stories-title">Start in Abraham’s tent. End up on Einstein’s porch.</h2>
+              <p class="intro">One long family story, told a night at a time. Each one leaves your child with something to be proud of, and something to ask you about in the morning.</p>
+            </div>
+            <div class="lang" role="group" aria-label="Story language">
+              <button type="button" id="lang-en" data-lang="en" aria-pressed="true">English</button>
+              <button type="button" id="lang-he" data-lang="he" aria-pressed="false" lang="he">עברית</button>
+            </div>
+          </div>
+          <ul class="stories" data-stories lang="en" dir="ltr">
+            <li>
+              <img src="images/stories/abraham.webp" width="512" height="512" loading="lazy" alt="Abraham pours cool water for three travelers beside his tent" />
+              <div data-text="en">
+                <h3>Abraham &amp; Sarah’s Open Tent</h3>
+                <p class="value">Hachnasat orchim: welcoming guests</p>
+                <p>Three tired travelers find a tent open on all four sides, with cool water, shade and fresh warm bread.</p>
+                <p class="length">6 minutes. Free.</p>
+              </div>
+              <div data-text="he" hidden>
+                <h3>האוהל הפתוח של אברהם ושרה</h3>
+                <p class="value">הכנסת אורחים</p>
+                <p>אברהם ושרה מקבלים בברכה שלושה אורחים באוהל הפתוח מכל ארבעת הצדדים, עם מים קרירים, צל ולחם טרי וחם.</p>
+                <p class="length">5 דקות. חינם.</p>
+              </div>
+            </li>
+            <li>
+              <img src="images/stories/moses-basket.webp" width="512" height="512" loading="lazy" alt="Miriam watches baby Moses float in a reed basket on the Nile" />
+              <div data-text="en">
+                <h3>Moses in the Basket</h3>
+                <p class="value">A big sister’s courage</p>
+                <p>A tiny baby floats safely in a reed basket on the quiet Nile, watched over by his big sister Miriam.</p>
+                <p class="length">6 minutes. Free.</p>
+              </div>
+              <div data-text="he" hidden>
+                <h3>משה בתיבה</h3>
+                <p class="value">האומץ של אחות גדולה</p>
+                <p>תינוק קטן צף בבטחה בתיבת קני סוף על הנילוס השקט, ואחותו הגדולה מרים שומרת עליו.</p>
+                <p class="length">6 דקות. חינם.</p>
+              </div>
+            </li>
+            <li>
+              <img src="images/stories/burning-bush-page.webp" width="512" height="512" loading="lazy" alt="Moses stands with a lamb before the glowing bush" />
+              <div data-text="en">
+                <h3>Moses the Shepherd &amp; the Burning Bush</h3>
+                <p class="value">Caring for the smallest one</p>
+                <p>Moses follows a thirsty little lamb to a stream, carries it on his shoulders, and finds a gently glowing bush.</p>
+                <p class="length">7 minutes. With a subscription.</p>
+              </div>
+              <div data-text="he" hidden>
+                <h3>משה הרועה והסנה הבוער</h3>
+                <p class="value">לדאוג גם לקטן ביותר</p>
+                <p>משה הרועה הולך בעקבות טלה קטן וצמא אל פלג מים, נושא אותו על כתפיו ומגלה שיח זוהר בעדינות.</p>
+                <p class="length">6 דקות. במנוי.</p>
+              </div>
+            </li>
+            <li>
+              <img src="images/stories/einstein.webp" width="512" height="512" loading="lazy" alt="Einstein and the children hold a blanket with a heavy ball in the middle" />
+              <div data-text="en">
+                <h3>Einstein’s Theory of Relativity</h3>
+                <p class="value">Never stop asking why</p>
+                <p>Zuri, Teo, Juno and Pip ride a smooth train to Albert Einstein’s porch, where a ball on a blanket explains the universe.</p>
+                <p class="length">9 minutes. Free.</p>
+              </div>
+              <div data-text="he" hidden>
+                <h3>תורת היחסות של איינשטיין</h3>
+                <p class="value">לא להפסיק לשאול למה</p>
+                <p>זורי, תאו, ג׳ונו ופיפ נוסעים ברכבת חלקה ומבקרים במרפסת של אלברט איינשטיין.</p>
+                <p class="length">9 דקות. חינם.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="band zuri" aria-labelledby="zuri-title">
+        <div class="wrap">
+          <h2 id="zuri-title">Other nights, follow Zuri and friends.</h2>
+          <p class="intro" style="color: inherit">Zuri, Teo, Juno and Pip the owl go looking for how the world works, from an underwater tunnel to the planet Jupiter.</p>
+          <ul class="tiles">
+            <li><img src="images/stories/the-northern-lights.webp" width="512" height="340" loading="lazy" alt="" /><span>The Northern Lights</span></li>
+            <li><img src="images/stories/the-aquarium.webp" width="512" height="340" loading="lazy" alt="" /><span>The Aquarium</span></li>
+            <li><img src="images/stories/jupiter.webp" width="512" height="340" loading="lazy" alt="" /><span>Jupiter</span></li>
+            <li><img src="images/stories/a-symphony-orchestra.webp" width="512" height="340" loading="lazy" alt="" /><span>A Symphony Orchestra</span></li>
+            <li><img src="images/stories/the-farm-field.webp" width="512" height="340" loading="lazy" alt="" /><span>The Farm Field</span></li>
+            <li><img src="images/stories/rescue-dogs-in-the-mountains.webp" width="512" height="340" loading="lazy" alt="" /><span>Rescue Dogs in the Mountains</span></li>
+            <li><img src="images/stories/the-construction-site.webp" width="512" height="340" loading="lazy" alt="" /><span>The Construction Site</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="band app" id="app" aria-labelledby="app-title">
+        <div class="wrap">
+          <h2 id="app-title">Made for the last ten minutes of the day.</h2>
+          <p class="intro">A dark, quiet app that a tired parent can run with one thumb.</p>
+          <ol class="phones">
+            <li>
+              <div class="phone"><img src="images/app/home.webp" width="660" height="1434" loading="lazy" alt="Qamishlo bedtime home screen with tonight’s story, Einstein’s Theory of Relativity" /></div>
+              <h3>Tonight’s story is waiting</h3>
+              <p>Open Bedtime and one story is already picked. No scrolling at 7:45.</p>
+            </li>
+            <li>
+              <div class="phone"><img src="images/app/catalog.webp" width="660" height="1434" loading="lazy" alt="Qamishlo story catalog with illustrated covers" /></div>
+              <h3>Or let them choose</h3>
+              <p>Bible stories on one shelf, Zuri and Friends on the other.</p>
+            </li>
+            <li>
+              <div class="phone"><img src="images/app/player.webp" width="660" height="1434" loading="lazy" alt="Qamishlo player with the Einstein story, white noise choices and picture book downloads" /></div>
+              <h3>Press play, dim the lights</h3>
+              <p>When the story ends, white noise takes over for 10 minutes, 30 minutes, an hour or all night.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="band friday" aria-labelledby="friday-title">
+        <div class="wrap split">
+          <img src="images/stories/abraham-evening.webp" width="512" height="512" loading="lazy" alt="Abraham and Sarah sit together in their tent at night beside a small oil lamp" />
+          <div>
+            <h2 id="friday-title">For Friday night, print the book.</h2>
+            <p>The stories are illustrated picture books too. Download one as a PDF, print it before candle lighting, and read it aloud yourself with the phone put away.</p>
+            <p>Prefer an e-reader the rest of the week? EPUB and CBZ are there as well.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" id="price" aria-labelledby="price-title">
+        <div class="wrap">
+          <h2 id="price-title">Start free tonight.</h2>
+          <dl class="plans">
+            <div>
+              <dt>Free stories</dt>
+              <dd class="price">$0</dd>
+              <dd>Abraham and Sarah, baby Moses, Einstein and more, in English and Hebrew. No sign-in needed.</dd>
+            </div>
+            <div>
+              <dt>Monthly</dt>
+              <dd class="price">$5 <small>a month</small></dd>
+              <dd>The full library, with new stories added each week.</dd>
+            </div>
+            <div>
+              <dt>Annual</dt>
+              <dd class="price">$40 <small>a year</small></dd>
+              <dd>The same library for a third less.</dd>
+            </div>
+          </dl>
+          <p class="fine">Some stories are unlocked for you to keep, even if you cancel. Prices are for the US and may differ in your store. Subscriptions renew automatically until you cancel in your App Store or Google Play account.</p>
+        </div>
+      </section>
+
+      <section class="band" style="padding-top: 0" aria-labelledby="faq-title">
+        <div class="wrap faq">
+          <h2 id="faq-title">Parents ask</h2>
+          <div>
+          <details open>
+            <summary>Do we need to be observant?</summary>
+            <p>No. These are stories about people who were kind, brave and curious, and they belong to every Jewish family. If you would rather start with Einstein and Zuri, you can hide the Bible stories in Settings.</p>
+          </details>
+          <details>
+            <summary>What ages is it for?</summary>
+            <p>Ages 3 to 9. Each story is a 12-page picture book with narration, and most run between five and nine minutes.</p>
+          </details>
+          <details>
+            <summary>Is my child on a screen at bedtime?</summary>
+            <p>Only if you want them to be. Press play and put the phone face down: the narration carries the story, and it keeps playing with the screen locked.</p>
+          </details>
+          <details>
+            <summary>Does my child need an account?</summary>
+            <p>No. Free stories play without signing in, and accounts are for adults only.</p>
+          </details>
+          <details>
+            <summary>Does it work without internet?</summary>
+            <p>Yes. Save a story offline first and it will play on a plane, or at Savta’s house with the bad Wi-Fi.</p>
+          </details>
+          <details>
+            <summary>What about the audio courses?</summary>
+            <p>They are still here. Choose Courses when you open the app for grown-up listening.</p>
+          </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="band goodnight" id="download" aria-labelledby="download-title">
+        <div class="wrap split">
+          <div>
+            <h2 id="download-title">Laila tov.</h2>
+            <p>That’s “good night”. Get Jewish Bedtime Stories by Qamishlo on your phone now and tonight’s story will be ready by bath time.</p>
+            <div class="stores">
+            <a class="store" href="https://apps.apple.com/us/app/qamishlo/id6813604998" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#apple" /></svg>
+              <span><small>Download on the</small><b>App Store</b></span>
+            </a>
+            <a class="store" href="https://play.google.com/store/apps/details?id=com.qamishlo.app.beta" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#play" /></svg>
+              <span><small>Get it on</small><b>Google Play</b></span>
+            </a>
+          </div>
+          </div>
+          <img src="images/stories/asleep.webp" width="512" height="512" loading="lazy" alt="Teo, Zuri and Juno asleep under a patchwork quilt, with the owl dozing on the bedpost" />
+        </div>
       </section>
     </main>
 
     <footer class="footer">
-      <a class="logo" href="#top">
-        <img class="logo-mark" src="mark.png?v=2" width="28" height="28" alt="" />
-        <span class="logo-word">Qamishlo</span>
-      </a>
-      <div class="footer-meta">
-        <p class="footer-links">
-          <a href="/privacy">Privacy</a>
-          <span aria-hidden="true">·</span>
-          <a href="/terms">Terms</a>
-        </p>
-        <p>Screen-free AI audio courses and bedtime stories. © 2026</p>
-        <p class="footer-credit">
-          created by Gidrono -
-          <a href="mailto:gidi@qamishlo.org">gidi@qamishlo.org</a>
-        </p>
+      <div class="wrap">
+        <a class="logo" href="/">Qamishlo <small>Jewish Bedtime Stories</small></a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="mailto:gidi@qamishlo.org">gidi@qamishlo.org</a>
+        <span>Created by Gidrono. © 2026</span>
       </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=3"></script>
   </body>
 </html>
