@@ -1,8 +1,9 @@
 # Qamishlo
 
-Public landing page for **Qamishlo** - adult AI audio courses plus Bedtime Stories parents play for kids.
+Public landing page for **Qamishlo**: narrated Jewish bedtime stories for ages 3 to 9, in English and Hebrew.
 
-Visual design tracks the product app (sage/mint, Fraunces, wheel+book mark, desert vista).
+Artwork and screenshots in `images/` come from the app. The previous audio-courses design is kept on the
+`archive/courses-design-2026-12` branch.
 
 Hosted on **GitHub Pages**. Pushes to `main` publish automatically.
 
