@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Qamishlo for schools</title>
+  <link rel="icon" href="/favicon.png">
+  <style>
+    body { margin: 0; padding: 24px 16px; background: #0f1226; color: #f2f1fb; font: 16px/1.5 system-ui, sans-serif; }
+    main { max-width: 420px; margin: 0 auto; }
+    label { display: block; margin: 16px 0 6px; font-weight: 600; }
+    input, button { width: 100%; box-sizing: border-box; padding: 12px; border-radius: 10px; font: inherit; }
+    input { border: 1px solid #5b5f86; background: #191d38; color: inherit; }
+    button { margin-top: 20px; border: 0; background: #f0c36a; color: #1c1605; font-weight: 700; }
+    button:disabled { opacity: 0.6; }
+    small { color: #b9b8d6; }
+    #result { margin-top: 16px; }
+    #result.error { color: #ff9d9d; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Qamishlo bedtime stories</h1>
+    <p>Enter the code from your school or kindergarten to unlock the full story library.</p>
+    <form id="form">
+      <label for="email">Your email</label>
+      <input id="email" name="email" type="email" autocomplete="email" maxlength="320" required>
+      <small>Use the same email you sign in with in the app. If you sign in with Apple and chose “Hide My Email”, enter the hidden address Apple created.</small>
+      <label for="code">School code</label>
+      <input id="code" name="code" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="80" required>
+      <button type="submit">Unlock stories</button>
+    </form>
+    <p id="result" role="status"></p>
+    <p><small>We keep your email only to give you access. Deleting your account in the app removes it.</small></p>
+  </main>
+  <script>
+    var form = document.getElementById("form");
+    var result = document.getElementById("result");
+    var button = form.querySelector("button");
+    form.code.value = new URLSearchParams(location.search).get("code") || "";
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      button.disabled = true;
+      result.className = "";
+      result.textContent = "Please wait…";
+      var email = form.email.value.trim();
+      fetch("https://qamishlo-gidi.westus2.cloudapp.azure.com/v1/access-codes/register", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email: email, code: form.code.value })
+      }).then(function (response) {
+        return response.json().then(function (body) {
+          if (!response.ok) throw new Error(body.message || "");
+          result.textContent = "Done. Open the app and sign in with " + email + ".";
+        });
+      }).catch(function (error) {
+        result.className = "error";
+        result.textContent = error.message || "Something went wrong. Please try again.";
+      }).finally(function () {
+        button.disabled = false;
+      });
+    });
+  </script>
+</body>
+</html>
