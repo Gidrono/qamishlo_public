@@ -63,6 +63,7 @@
     }
   },
   {
+    "home": true,
     "en": {
       "q": "Do we need to be observant Jews?",
       "a": "No. These are stories about people who were kind, brave and curious, and they belong to every Jewish family. If you would rather start with Einstein and Zuri, you can hide the Bible stories in Settings."
@@ -73,14 +74,13 @@
     }
   },
   {
-    "home": true,
     "en": {
-      "q": "Are stories and narration made with AI?",
-      "a": "Yes. Qamishlo stories and narration are created with AI. The creator selects and reviews each story before publishing."
+      "q": "Are the stories, narration and illustrations made with AI?",
+      "a": "Yes. Qamishlo stories, narration and illustrations are created with AI. The creator selects and reviews each story before publishing."
     },
     "he": {
       "q": "האם הסיפורים נוצרו בעזרת בינה מלאכותית?",
-      "a": "כן. הסיפורים והקריינות של Qamishlo נוצרים בעזרת בינה מלאכותית. היוצר בוחר ובודק כל סיפור לפני הפרסום."
+      "a": "כן. הסיפורים, הקריינות והאיורים של Qamishlo נוצרים בעזרת בינה מלאכותית. היוצר בוחר ובודק כל סיפור לפני הפרסום."
     }
   },
   {

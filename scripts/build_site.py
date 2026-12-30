@@ -42,7 +42,7 @@ UI = {
         "listen": "Listen to it tonight", "about_story": "About this story", "talk": "Talk about it",
         "related": "More stories", "listen_free": "This story is free in the Qamishlo app, with narration and pictures. No sign-in needed.",
         "listen_locked": "The full narrated picture book is in the Qamishlo app with a subscription.",
-        "disclosure": "Qamishlo stories and narration are created with AI. The creator selects and reviews each story before publishing.",
+        "disclosure": "Qamishlo stories, narration and illustrations are created with AI. The creator selects and reviews each story before publishing.",
         "switch": "עברית",
     },
     "he": {
@@ -55,7 +55,7 @@ UI = {
         "listen": "להאזין לסיפור הערב", "about_story": "על הסיפור", "talk": "לדבר על זה",
         "related": "עוד סיפורים", "listen_free": "הסיפור הזה מחכה באפליקציית Qamishlo בחינם, עם קריינות ואיורים. אין צורך להירשם.",
         "listen_locked": "הספר המאויר והמוקלט המלא נמצא באפליקציית Qamishlo, במנוי.",
-        "disclosure": "הסיפורים והקריינות של Qamishlo נוצרים בעזרת בינה מלאכותית. היוצר בוחר ובודק כל סיפור לפני הפרסום.",
+        "disclosure": "הסיפורים, הקריינות והאיורים של Qamishlo נוצרים בעזרת בינה מלאכותית. היוצר בוחר ובודק כל סיפור לפני הפרסום.",
         "switch": "English",
     },
 }
@@ -338,8 +338,7 @@ def story_page(lang, slug, story, catalog, stories):
         <h2>{ui['related']}</h2>
         <ul class="stories related">{related}
         </ul>
-      </section>
-      <p class="legal-note">{ui['disclosure']}</p>"""
+      </section>"""
     book = {
         "@type": "Book", "@id": f"{url}#book", "name": title, "url": url, "description": version["description"],
         "image": SITE + cover, "inLanguage": lang, "typicalAgeRange": "3-9", "isAccessibleForFree": version["free"],
