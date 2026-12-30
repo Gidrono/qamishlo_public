@@ -76,7 +76,8 @@ def require(ok, message):
 
 
 def curly(title):
-    return title.replace("'", "’")
+    """The title as shown on the site, which says Moshe where the app's English titles say Moses."""
+    return title.replace("'", "’").replace("Moses", "Moshe")
 
 
 def local(lang, path):
