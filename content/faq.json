@@ -1,0 +1,116 @@
+[
+  {
+    "home": true,
+    "en": {
+      "q": "What is Qamishlo and what ages is it for?",
+      "a": "Qamishlo is an app with narrated bedtime stories for children ages 3 to 9. There are two collections: Torah Stories for Bedtime, and Zuri and Friends. Each story is a 12-page picture book with narration, and most run between five and nine minutes."
+    },
+    "he": {
+      "q": "מה זה Qamishlo ולאיזה גיל זה מתאים?",
+      "a": "Qamishlo היא אפליקציה עם סיפורים מוקלטים לפני השינה לילדים בגילאי 3 עד 9. יש בה שני אוספים: סיפורי תורה לפני השינה, וזורי והחבר׳ה. כל סיפור הוא ספר מאויר בן 12 עמודים עם קריינות, ורוב הסיפורים נמשכים בין חמש לתשע דקות."
+    }
+  },
+  {
+    "en": {
+      "q": "Which languages and devices are available?",
+      "a": "Stories are in English and Hebrew, for iPhone and Android. Most stories come in both languages, and a few are in English only for now."
+    },
+    "he": {
+      "q": "באילו שפות ובאילו מכשירים אפשר להאזין?",
+      "a": "הסיפורים בעברית ובאנגלית, לאייפון ולאנדרואיד. רוב הסיפורים קיימים בשתי השפות, וכמה מהם רק באנגלית בינתיים."
+    }
+  },
+  {
+    "home": true,
+    "en": {
+      "q": "How much does it cost and what’s free?",
+      "a": "Several stories are free, with no sign-in. The full library is $5 a month or $40 a year in the US, and prices may differ in your store. Subscriptions renew automatically until you cancel. You can see which stories are free on the <a href=\"/stories/\">stories page</a>."
+    },
+    "he": {
+      "q": "כמה זה עולה והאם יש סיפורים בחינם?",
+      "a": "כמה סיפורים פתוחים בחינם, בלי הרשמה. הספרייה המלאה עולה בארצות הברית 5 דולר לחודש או 40 דולר לשנה, והמחיר עשוי להיות שונה בחנות שלכם. המנוי מתחדש אוטומטית עד שמבטלים אותו. ב<a href=\"/he/stories/\">עמוד הסיפורים</a> אפשר לראות אילו סיפורים בחינם."
+    }
+  },
+  {
+    "home": true,
+    "en": {
+      "q": "Can we listen with the screen off?",
+      "a": "Yes. Press play and put the phone face down. The narration keeps playing with the screen locked, and white noise can take over when the story ends."
+    },
+    "he": {
+      "q": "אפשר להאזין כשהמסך כבוי?",
+      "a": "כן. לוחצים על הפעלה ומניחים את הטלפון עם המסך כלפי מטה. הקריינות ממשיכה גם כשהמסך נעול, וכשהסיפור נגמר אפשר להמשיך עם רעש לבן."
+    }
+  },
+  {
+    "en": {
+      "q": "Does my child need an account?",
+      "a": "No. Free stories play without signing in, and accounts are for adults only."
+    },
+    "he": {
+      "q": "הילד או הילדה צריכים חשבון?",
+      "a": "לא. הסיפורים החינמיים מתנגנים בלי הרשמה, והחשבונות מיועדים למבוגרים בלבד."
+    }
+  },
+  {
+    "en": {
+      "q": "Does it work offline?",
+      "a": "Yes. Save a story offline first and it will play on a plane, or at Savta’s house with the bad Wi-Fi."
+    },
+    "he": {
+      "q": "זה עובד בלי אינטרנט?",
+      "a": "כן. שומרים את הסיפור מראש להאזנה בלי חיבור, והוא יתנגן גם במטוס או אצל סבתא כשהאינטרנט חלש."
+    }
+  },
+  {
+    "en": {
+      "q": "Do we need to be observant Jews?",
+      "a": "No. These are stories about people who were kind, brave and curious, and they belong to every Jewish family. If you would rather start with Einstein and Zuri, you can hide the Bible stories in Settings."
+    },
+    "he": {
+      "q": "צריך להיות משפחה דתית?",
+      "a": "לא. אלה סיפורים על אנשים טובי לב, אמיצים וסקרנים, והם שייכים לכל משפחה יהודית. אם אתם מעדיפים להתחיל עם איינשטיין וזורי, אפשר להסתיר את סיפורי התנ״ך בהגדרות."
+    }
+  },
+  {
+    "home": true,
+    "en": {
+      "q": "Are stories and narration made with AI?",
+      "a": "Yes. Qamishlo stories and narration are created with AI. The creator selects and reviews each story before publishing."
+    },
+    "he": {
+      "q": "האם הסיפורים נוצרו בעזרת בינה מלאכותית?",
+      "a": "כן. הסיפורים והקריינות של Qamishlo נוצרים בעזרת בינה מלאכותית. היוצר בוחר ובודק כל סיפור לפני הפרסום."
+    }
+  },
+  {
+    "en": {
+      "q": "Can we print stories for Shabbat?",
+      "a": "Yes. Download a story as a PDF, print it before candle lighting, and read it aloud yourself. EPUB and CBZ files are available for e-readers."
+    },
+    "he": {
+      "q": "אפשר להדפיס סיפורים לשבת?",
+      "a": "כן. מורידים את הסיפור כקובץ PDF, מדפיסים לפני הדלקת נרות וקוראים בקול. לקוראים אלקטרוניים יש גם קובצי EPUB ו־CBZ."
+    }
+  },
+  {
+    "en": {
+      "q": "How do I cancel or contact you?",
+      "a": "Cancel any time in the subscription settings of your App Store or Google Play account. For anything else, write to <a href=\"mailto:gidi@qamishlo.org\">gidi@qamishlo.org</a>."
+    },
+    "he": {
+      "q": "איך מבטלים מנוי או יוצרים קשר?",
+      "a": "אפשר לבטל בכל זמן בהגדרות המינויים של App Store או Google Play. לכל דבר אחר, כתבו לנו אל <a href=\"mailto:gidi@qamishlo.org\">gidi@qamishlo.org</a>."
+    }
+  },
+  {
+    "en": {
+      "q": "What about the audio courses?",
+      "a": "They are still here. Choose Courses when you open the app for grown-up listening."
+    },
+    "he": {
+      "q": "ומה עם הקורסים המוקלטים?",
+      "a": "הם עדיין כאן. כשפותחים את האפליקציה אפשר לבחור ב־Courses ולהאזין לתכנים למבוגרים."
+    }
+  }
+]

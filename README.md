@@ -18,4 +18,35 @@ The zone `qamishlo.org` is in resource group `rg-qamishlo-web` (ImprovMX MX/SPF 
 - `www` `CNAME` → `Gidrono.github.io`
 - Mail via ImprovMX (unchanged)
 
-Open `index.html` in a browser, or serve the repo root with any static host.
+## Building the pages
+
+The homepage, stories, questions and about pages, in English and Hebrew, and `sitemap.xml` are generated.
+Edit `content/`, not the generated HTML. `privacy/`, `terms/`, `school/` and `robots.txt` are edited by hand.
+
+```bash
+python3 scripts/build_site.py
+python3 -m http.server 4173
+```
+
+The script needs only Python 3.9 or newer. It reads the app's public catalog to learn which stories are
+published and free, checks every page, and writes nothing if a check fails.
+
+- `content/stories/<slug>.json`: one file per story page, both languages
+- `content/pages.json` and `content/pages/`: titles, descriptions and text of the other pages
+- `content/faq.json`: questions and answers; `"home": true` also shows one on the homepages
+- `images/covers/`: covers from the app, named by catalog slug
+
+### Adding a story
+
+1. Publish it in the app first. A new story shows up on the stories page at the next build, without a link.
+2. Run `python3 scripts/build_site.py --fetch-covers` to download its cover.
+3. To give it a page, add `content/stories/<slug>.json`, using an existing file as the model. Set `"approved": true`
+   only once Gidi has approved the story and the page text. For each language include `title` (exactly as in the
+   app), `seo_title`, `description`, `summary`, `cover_alt`, `context`, `questions` and one of:
+   - `text`: the full story as a list of paragraphs, **only if the story is free in that language**
+   - `preview`: a separate 100 to 150 word summary, for paid stories
+4. Build, open a pull request, and merge after Gidi approves it.
+
+This repository is public, so never commit the full text of a paid story, even briefly. If a free story becomes
+paid, the build fails until its `text` is replaced with a `preview`. Git history and caches may still hold the old
+text. If a story leaves the app, the build says so and deletes its page.
