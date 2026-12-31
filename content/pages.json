@@ -1,0 +1,46 @@
+{
+  "home": {
+    "path": "/",
+    "en": {
+      "title": "Jewish Bedtime Stories in English and Hebrew | Qamishlo",
+      "description": "Screen-free narrated Bible stories and Zuri adventures for kids ages 3 to 9, in English and Hebrew. Start with free stories."
+    },
+    "he": {
+      "title": "סיפורים לימודיים לפני השינה לילדים בעברית ובאנגלית | קאמישלו",
+      "description": "סיפורים מוקלטים לילדים בגילאי 3 עד 9: סיפורי התנ\"ך לילדים, וסיפורים על תרבות יהודית מודרנית. אפשר להתחיל בחינם, ואפשר רק להאזין מבלי שהילד יסתכל על מסך."
+    }
+  },
+  "stories": {
+    "path": "/stories/",
+    "en": {
+      "title": "All Bedtime Stories for Kids: Bible and Zuri Stories | Qamishlo",
+      "description": "Browse every Qamishlo bedtime story in English, from Abraham’s tent to the Northern Lights. Read the free ones here or listen in the app."
+    },
+    "he": {
+      "title": "כל הסיפורים לפני השינה בעברית | קאמישלו",
+      "description": "כל הסיפורים של קאמישלו בעברית: סיפורי תורה לפני השינה והרפתקאות של זורי והחבר׳ה. חלק מהסיפורים אפשר לקרוא כאן בחינם."
+    }
+  },
+  "faq": {
+    "path": "/faq/",
+    "en": {
+      "title": "Questions Parents Ask About Qamishlo Bedtime Stories",
+      "description": "Ages, prices, free stories, listening with the screen off, offline use, printing for Shabbat, and how AI is used in Qamishlo."
+    },
+    "he": {
+      "title": "שאלות ותשובות להורים על קאמישלו",
+      "description": "לאיזה גיל זה מתאים, כמה זה עולה, אילו סיפורים בחינם, האזנה כשהמסך כבוי ובלי אינטרנט, הדפסה לשבת ושימוש בבינה מלאכותית."
+    }
+  },
+  "about": {
+    "path": "/about/",
+    "en": {
+      "title": "About Qamishlo: Narrated Stories for Jewish Families",
+      "description": "What Qamishlo is, how its bedtime stories are made and reviewed, who Zuri is, and how to get in touch."
+    },
+    "he": {
+      "title": "אודות קאמישלו: סיפורים מוקלטים למשפחות יהודיות",
+      "description": "מה זה קאמישלו, איך יוצרים ובודקים את הסיפורים לפני השינה, מי זאת זורי ואיך יוצרים איתנו קשר."
+    }
+  }
+}

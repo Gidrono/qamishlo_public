@@ -1,0 +1,76 @@
+{
+  "en": {
+    "name": "Qamishlo",
+    "dir": "ltr",
+    "tagline": "Bedtime Stories for Jewish Families",
+    "stories": "Stories",
+    "faq": "Questions",
+    "about": "About",
+    "get": "Get the app",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "home": "Home",
+    "credit": "Created by Gidrono. © 2026",
+    "nav": "Primary",
+    "crumbs": "Breadcrumb",
+    "ios": [
+      "Download on the",
+      "App Store"
+    ],
+    "android": [
+      "Get it on",
+      "Google Play"
+    ],
+    "bible": "Torah Stories for Bedtime",
+    "zuri": "Zuri and Friends",
+    "minutes": "{} minutes",
+    "free": "Free",
+    "locked": "With a subscription",
+    "ages": "Ages 3 to 9",
+    "listen": "Listen to it tonight",
+    "about_story": "About this story",
+    "talk": "Talk about it",
+    "related": "More stories",
+    "listen_free": "This story is free in the Qamishlo app, with narration and pictures. No sign-in needed.",
+    "listen_locked": "The full narrated picture book is in the Qamishlo app with a subscription.",
+    "disclosure": "Qamishlo stories, narration and illustrations are created with AI. The creator selects and reviews each story before publishing.",
+    "switch": "עברית"
+  },
+  "he": {
+    "name": "קאמישלו",
+    "dir": "rtl",
+    "tagline": "סיפורים לפני השינה למשפחות יהודיות",
+    "stories": "סיפורים",
+    "faq": "שאלות",
+    "about": "אודות",
+    "get": "להורדה",
+    "privacy": "פרטיות (באנגלית)",
+    "terms": "תנאי שימוש (באנגלית)",
+    "home": "דף הבית",
+    "credit": "נוצר על ידי Gidrono. © 2026",
+    "nav": "ראשי",
+    "crumbs": "מיקום באתר",
+    "ios": [
+      "להורדה מ־",
+      "App Store"
+    ],
+    "android": [
+      "להורדה מ־",
+      "Google Play"
+    ],
+    "bible": "סיפורי תורה לפני השינה",
+    "zuri": "זורי והחבר׳ה",
+    "minutes": "{} דקות",
+    "free": "חינם",
+    "locked": "במנוי",
+    "ages": "לגילאי 3 עד 9",
+    "listen": "להאזין לסיפור הערב",
+    "about_story": "על הסיפור",
+    "talk": "לדבר על זה",
+    "related": "עוד סיפורים",
+    "listen_free": "הסיפור הזה מחכה באפליקציית קאמישלו בחינם, עם קריינות ואיורים. אין צורך להירשם.",
+    "listen_locked": "הספר המאויר והמוקלט המלא נמצא באפליקציית קאמישלו, במנוי.",
+    "disclosure": "הסיפורים, הקריינות והאיורים של קאמישלו נוצרים בעזרת בינה מלאכותית. היוצר בוחר ובודק כל סיפור לפני הפרסום.",
+    "switch": "English"
+  }
+}
