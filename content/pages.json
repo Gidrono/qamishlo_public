@@ -42,5 +42,16 @@
       "title": "אודות קאמישלו: סיפורים מוקלטים למשפחות יהודיות",
       "description": "מה זה קאמישלו, איך יוצרים ובודקים את הסיפורים לפני השינה, מי זאת זורי ואיך יוצרים איתנו קשר."
     }
+  },
+  "bible": {
+    "path": "/bible-stories-for-kids/",
+    "en": {
+      "title": "Bible Bedtime Stories for Kids | Qamishlo",
+      "description": "Calm Bible bedtime stories for kids ages 3 to 9, from baby Moshe (Moses) to Deborah. Read a free story or listen in English or Hebrew on Qamishlo."
+    },
+    "he": {
+      "title": "סיפורי תורה לפני השינה לילדים | קאמישלו",
+      "description": "סיפורי תורה ותנ״ך מוקלטים לילדים בגילאי 3 עד 9, בעברית ובאנגלית, מאברהם ושרה ועד המלך שלמה. אפשר להתחיל בסיפור בחינם."
+    }
   }
 }

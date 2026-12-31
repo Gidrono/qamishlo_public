@@ -88,7 +88,7 @@ def twins(hebrew, english):
 
 def sections():
     pages = read_json(CONTENT / "pages.json")
-    names = {"home": "Homepage", "stories": "Stories list", "about": "About", "faq": "Questions page"}
+    names = {"home": "Homepage", "stories": "Stories list", "about": "About", "faq": "Questions page", "bible": "Bible stories page"}
     out = []
     for name, page in pages.items():
         items = [{"id": f"pages/{name}/{key}", "label": label, "en": page["en"][key], "he": page["he"][key]}
