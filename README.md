@@ -55,7 +55,8 @@ the site on this computer; commit the result to publish it. Story text is left o
    app), `seo_title`, `description`, `summary`, `cover_alt`, `context`, `questions` and one of:
    - `text`: the full story as a list of paragraphs, **only if the story is free in that language**
    - `preview`: a separate 100 to 150 word summary, for paid stories
-4. Build, open a pull request, and merge after Gidi approves it.
+4. Add a Bible story to `content/pages/bible.en.html` and `bible.he.html`. The build reminds you if one is missing.
+5. Build, open a pull request, and merge after Gidi approves it.
 
 This repository is public, so never commit the full text of a paid story, even briefly. If a free story becomes
 paid, the build fails until its `text` is replaced with a `preview`. Git history and caches may still hold the old

@@ -202,6 +202,7 @@ def layout(lang, path, title, description, body, paired=True, graph=None, image=
       <div class="wrap">
         <a class="logo" href="{local(lang, '/')}">{ui['name']} <small>{ui['tagline']}</small></a>
         <a href="{local(lang, '/stories/')}">{ui['stories']}</a>
+        <a href="{local(lang, '/bible-stories-for-kids/')}">{ui['bible']}</a>
         <a href="{local(lang, '/faq/')}">{ui['faq']}</a>
         <a href="{local(lang, '/about/')}">{ui['about']}</a>
         <a href="/privacy/">{ui['privacy']}</a>
@@ -248,6 +249,24 @@ def story_card(lang, slug, entry, story, level="h3"):
               <{level}>{title}</{level}>{summary}
               <p class="length">{'. '.join(facts(lang, entry))}.</p>
             </li>"""
+
+
+def card_part(part, slug, lang, catalog, stories):
+    """The live parts of a hand-written card: {{card:slug}} is its picture and title, {{length:slug}} its length and access."""
+    require(lang in catalog.get(slug, {}), f"a page shows {slug} ({lang}), which is not in the app")
+    entry = catalog[slug][lang]
+    if part == "length":
+        return f'<p class="length">{". ".join(facts(lang, entry))}.</p>'
+    title = escape(curly(entry["title"]))
+    if slug in stories and lang in stories[slug]["languages"]:
+        title = f'<a href="{local(lang, f"/stories/{slug}/")}">{title}</a>'
+    return f'<img src="/images/covers/{entry["slug"]}.webp" width="512" height="512" loading="lazy" alt="" />\n            <h3>{title}</h3>'
+
+
+def note_missing(body, lang, catalog):
+    for slug, versions in catalog.items():
+        if lang in versions and versions[lang]["collection"] == "bible" and f"{{{{card:{slug}}}}}" not in body:
+            print(f"NOTE: {slug} is not on the Bible stories page yet. Add it to content/pages/bible.{lang}.html.")
 
 
 def organization():
@@ -371,6 +390,9 @@ def render(catalog, stories):
                 "nav": nav(lang, switch), "stores": store_links(lang), "disclosure": UI[lang]["disclosure"],
                 "faq": faq_blocks(lang), "faq_home": faq_blocks(lang, True), "index": stories_index(lang, catalog, stories),
             }
+            if name == "bible":
+                note_missing(body, lang, catalog)
+            body = re.sub(r"\{\{(card|length):([\w-]+)\}\}", lambda m: card_part(m[1], m[2], lang, catalog, stories), body)
             body = re.sub(r"\{\{(\w+)\}\}", lambda m: values[m.group(1)], body)
             if name != "home":
                 body = inner(lang, switch, body, "legal wide" if name == "stories" else "legal")
